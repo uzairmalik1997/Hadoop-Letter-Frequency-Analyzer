@@ -1,0 +1,6 @@
+it/unipi/hadoop/LetterFrequency$FrequencyReducer.class
+it/unipi/hadoop/LetterFrequency$TotalCountReducer.class
+it/unipi/hadoop/LetterFrequency$TotalCountCombiner.class
+it/unipi/hadoop/LetterFrequency$FrequencyMapper.class
+it/unipi/hadoop/LetterFrequency$TotalCountMapper.class
+it/unipi/hadoop/LetterFrequency.class
